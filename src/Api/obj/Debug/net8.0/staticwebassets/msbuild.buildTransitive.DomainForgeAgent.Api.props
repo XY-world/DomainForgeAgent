@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/DomainForgeAgent.Api.props" />
+</Project>

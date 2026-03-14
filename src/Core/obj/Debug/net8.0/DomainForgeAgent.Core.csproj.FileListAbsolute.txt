@@ -1,0 +1,12 @@
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.csproj.AssemblyReference.cache
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.AssemblyInfoInputs.cache
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.AssemblyInfo.cs
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.csproj.CoreCompileInputs.cache
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/bin/Debug/net8.0/DomainForgeAgent.Core.deps.json
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/bin/Debug/net8.0/DomainForgeAgent.Core.dll
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/bin/Debug/net8.0/DomainForgeAgent.Core.pdb
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.dll
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/refint/DomainForgeAgent.Core.dll
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/DomainForgeAgent.Core.pdb
+/home/azureuser/.openclaw/workspace/DomainForgeAgent/src/Core/obj/Debug/net8.0/ref/DomainForgeAgent.Core.dll
